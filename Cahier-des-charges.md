@@ -16,9 +16,9 @@ Le jeu est destiné à l’usage exclusif de M. Zigotto.
 ## FONCTIONNALITÉS
 * 2 à 4 joueurs
 * Évènements en partie venant bouleverser le cours du jeu (ex : un bonus, malus, piège)
-* Chacun son tour
-* Jouer en ligne de commande
-* Combinaison de deux ou plusieurs jeux
+* Mécanisme de tour par tour
+* Possibilité de jouer en ligne de commande
+* Le jeu est le produit de la combinaison de deux ou plusieurs jeux
 * Parties courtes : 3 – 5 minutes
  
 
