@@ -1,0 +1,3 @@
+# DESCRIPTION
+ 
+Le MVP consiste en la création d'un jeu représenté en mode texte avec des cases et une grille, en mettant en place les éléments essentiels pour son fonctionnement. Le jeu est conçu pour être joué sans nécessiter une interface graphique sophistiquée, se concentrant plutôt sur la mécanique de jeu. Le jeu se déroule en mode texte, sans interface graphique. Le MVP inclut les fonctionnalités suivantes : Un plateau de jeu disposée sur une grille. La possibilité de déplacer des pièces sur le plateau. Un mécanisme de tour par tour pour les joueurs. Une interaction textuelle avec le jeu.
