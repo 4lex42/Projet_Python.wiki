@@ -46,3 +46,4 @@ Projet sur un mois :
 ## BUDGET
 Budget illimité. Le développement du projet est de 8000 euros avec possibilités d’ajustements selon les besoins du client.
 
+GROUPE 2TL1-7
