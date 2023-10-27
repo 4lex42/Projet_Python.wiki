@@ -14,7 +14,7 @@ Pas d’utilisateur défini. Le jeu n’a pas de fonctionnalités afin de gérer
 Le jeu est destiné à l’usage exclusif de M. Zigotto.
  
 ## FONCTIONNALITÉS
-* 2 à 4 joueurs
+* Parties de 2 à 4 joueurs
 * Évènements en partie venant bouleverser le cours du jeu (ex : un bonus, malus, piège)
 * Mécanisme de tour par tour
 * Possibilité de jouer en ligne de commande
