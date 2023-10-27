@@ -1,5 +1,3 @@
-# CAHIER DES CHARGES
- 
 ## PRÉSENTATION DU CLIENT
 Nom : M. Zigotto
  
