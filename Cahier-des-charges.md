@@ -18,14 +18,14 @@ Le jeu est destiné à l’usage exclusif de M. Zigotto.
 * Évènements en partie venant bouleverser le cours du jeu (ex : un bonus, malus, piège)
 * Mécanisme de tour par tour
 * Possibilité de jouer en ligne de commande
-* Le jeu est le produit de la combinaison de deux ou plusieurs jeux
 * Parties courtes : 3 – 5 minutes
+* Garder un historique de points cumulés par les joueurs
  
 
 ## EXIGENCES NON FONCTIONNELLES
 * Les pièces du jeu sont roses
 * Jeu de plateau
-* Garder un historique de points cumulés par les joueurs
+* Le jeu est le produit de la combinaison de deux ou plusieurs jeux
  
 ## CONTRAINTES TECHNIQUES
 Développement en langage Python.
