@@ -13,3 +13,17 @@ La relation entre ChessPiece et ChessBoard est représentée avec une cardinalit
 
 La relation entre ChessBoard et ChessPiece est nommée 'possède' car la classe ChessBoard possède des instances de la classe ChessPiece, car les pièces d'échecs sont placées et déplacées sur le plateau.
 La relation entre ChessBoard et ChessGame est nommée 'contient' car la classe ChessGame contient la classe ChessBoard pour représenter le plateau de jeu.
+
+![schema_architecture](https://github.com/4lex42/Projet_Python/assets/147057159/68c17875-2521-47cd-ae59-38000a68f54a)
+
+Chaque boîte représente un composant du système et les flèches indiquent la direction des dépendances. Les éléments sont organisés de haut en bas montrant comment l'interface interagit avec le jeu et comment le jeu manipule le plateau et les pièces.
+
+* De l'Interface vers ChessGame :
+Les entrées de l'utilisateur (souris ou terminal) sont transmises à l'objet ChessGame. Cette flèche indique que ChessGame utilise l'interface graphique pour recevoir des commandes utilisateur.
+* De ChessGame vers ChessBoard :
+ChessGame utilise ChessBoard pour représenter et manipuler l'état du plateau de jeu.
+* De ChessBoard vers ChessPiece :
+Le plateau de jeu contient une liste d'objets ChessPiece, représentant les pièces présentes sur le plateau.
+* De ChessPiece vers Assets (Images des Pièces) :
+Les objets ChessPiece utilisent des images stockées dans les fichiers (Assets).
+Les images nécessaires pour représenter les pièces du plateau sont chargées au début du programme à partir des fichiers.
