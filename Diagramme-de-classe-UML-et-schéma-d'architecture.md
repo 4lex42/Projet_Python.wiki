@@ -1,4 +1,5 @@
-![diagramme_uml1](https://github.com/4lex42/Projet_Python/assets/147057159/8e3792bb-e68a-406c-bf3f-58c5df6c4068)
+![Classe UML](https://github.com/4lex42/Projet_Python/assets/147057159/b7e92481-c678-44f1-adfe-d0ab86a23f7d)
+
 
 Ce diagramme de classe UML représente les classes ChessPiece, ChessBoard et ChessGame. Ces trois classes sont modélisés en des blocs distincts qui sont reliés par des flèches qui montrent leur relations et leur cardinalités.
 Cette représentation permet de montrer le rôle de chaque classe dans le jeu de plateau.
