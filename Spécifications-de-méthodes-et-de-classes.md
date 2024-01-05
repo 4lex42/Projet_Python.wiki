@@ -1,4 +1,5 @@
 class GameRules:
+    
     def move_validation(self):
         """
         PRE: Aucune précondition spécifique pour cette méthode
