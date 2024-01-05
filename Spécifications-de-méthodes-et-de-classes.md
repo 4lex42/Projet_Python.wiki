@@ -22,6 +22,7 @@ class GameRules:
         pass
 
 class ChessBoard:
+    
     def __init__(self):
         """
         PRE: Aucune précondition spécifique pour cette méthode
@@ -59,6 +60,7 @@ class ChessBoard:
 
 
 class ChessGame:
+    
     def __init__(self):
         """
         PRE: Aucune précondition spécifique pour cette méthode
@@ -90,6 +92,7 @@ class ChessGame:
 
 
 class ChessPiece:
+    
     def __init__(self):
         """
         PRE: Aucune précondition spécifique pour cette méthode
@@ -107,6 +110,7 @@ class ChessPiece:
 
 
 class Player:
+    
     def __init__(self):
         """
         PRE: Aucune précondition spécifique pour cette méthode
