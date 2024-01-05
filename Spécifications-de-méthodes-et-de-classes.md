@@ -125,3 +125,5 @@ class Player:
         POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
         """
         pass
+
+![UMLCLASSDIAGRAM](https://github.com/4lex42/Projet_Python/assets/147057159/09240496-469d-4992-ab61-9e73e751fd38)
