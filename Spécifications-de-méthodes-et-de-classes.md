@@ -7,8 +7,8 @@
 
 ## Spécifications des méthodes
 
-### ChessGame (Alex Laroy)
-1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L13)**
+### [ChessGame](https://github.com/4lex42/Projet_Python/blob/master/chess_game.py) (Alex Laroy)
+1. **Méthode : `__init__`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -16,7 +16,7 @@
     - **RAISE :**
         - RuntimeError: Erreur lors de l'initialisation de Pygame.
 
-2. **Méthode : [`draw_game`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L22)**
+2. **Méthode : `draw_game`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -24,7 +24,7 @@
     - **RAISE :**
         - RuntimeError: Erreur lors du dessin du jeu.
 
-3. **Méthode : [`draw_sidebar`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L42)**
+3. **Méthode : `draw_sidebar`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -32,7 +32,7 @@
     - **RAISE :**
         - RuntimeError: Erreur lors du dessin de la barre latérale.
 
-4. **Méthode : [`run`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L66)**
+4. **Méthode : `run`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -40,8 +40,8 @@
     - **RAISE :**
         - RuntimeError: Erreur lors de l'exécution de la boucle du jeu d'échecs.
 
-### ChessPiece, Pawn, Rook, Knight, Bishop, King, Queen (Pierre-Louis Lefevre)
-1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L6)**
+### [ChessPiece, Pawn, Rook, Knight, Bishop, King, Queen](https://github.com/4lex42/Projet_Python/blob/master/chess_pieces.py) (Pierre-Louis Lefevre)
+1. **Méthode : `__init__`**
     - **PRE :**
         - image est une pygame.Surface, position est un tuple de deux entiers, color est une chaîne de caractères.
     - **POST :**
@@ -51,7 +51,7 @@
         - TypeError: Si la position n'est pas un tuple de deux entiers.
         - TypeError: Si la couleur n'est pas une chaîne de caractères.
 
-2. **Méthode : [`click_inside_piece`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L15)**
+2. **Méthode : `click_inside_piece`**
     - **PRE :**
         - x et y sont des entiers représentant des coordonnées sur la fenêtre.
     - **POST :**
@@ -59,7 +59,7 @@
     - **RAISE :**
         - TypeError: Si x ou y ne sont pas des entiers.
 
-3. **Méthode : [`move`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L24)**
+3. **Méthode : `move`**
     - **PRE :**
         - new_position est un tuple de deux entiers représentant la position cible sur le plateau, board est un objet ChessBoard.
     - **POST :**
@@ -69,10 +69,10 @@
         - TypeError: Si new_position n'est pas un tuple de deux entiers.
         - RuntimeError: Si une erreur survient lors de la mise à jour de la position.
 
-Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py) pour les spécifications des sous-classes de ChessPiece
+Voir le [code source](https://github.com/4lex42/Projet_Python/blob/master/chess_pieces.py) pour les spécifications des sous-classes de ChessPiece
 
-### ChessBoard (Yassa Wasiq)
-1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L11)**
+### [ChessBoard](https://github.com/4lex42/Projet_Python/blob/master/chess_board.py) (Yassa Wasiq)
+1. **Méthode : `__init__`**
     - **PRE :**
         - window est une fenêtre pygame.
     - **POST :**
@@ -81,7 +81,7 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
         - ValueError: Erreur si la fenêtre n'est pas une instance de pygame.Surface.
         - RuntimeError: Erreur lors de l'initialisation du plateau d'échecs.
 
-2. **Méthode : [`create_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L20)**
+2. **Méthode : `create_pieces`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -89,7 +89,7 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
     - **RAISE :**
         - RuntimeError: Erreur lors de la création et du placement des pièces d'échecs.
 
-3. **Méthode : [`draw_board`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L87)**
+3. **Méthode : `draw_board`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -97,7 +97,7 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
     - **RAISE :**
         - RuntimeError: Erreur lors du dessin du plateau d'échecs.
 
-4. **Méthode : [`draw_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L97)**
+4. **Méthode : `draw_pieces`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -105,7 +105,7 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
     - **RAISE :**
         - RuntimeError: Erreur lors du dessin des pièces d'échecs.
 
-5. **Méthode : [`shuffle_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L110)**
+5. **Méthode : `shuffle_pieces`**
     - **PRE :**
         - Aucun
     - **POST :**
@@ -113,7 +113,7 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
     - **RAISE :**
         - RuntimeError: Erreur lors du mélange des pièces sur le plateau.
 
-6. **Méthode : [`transform_random_piece_in_queen`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L122)**
+6. **Méthode : `transform_random_piece_in_queen`**
     - **PRE :**
         - Aucun
     - **POST :**
