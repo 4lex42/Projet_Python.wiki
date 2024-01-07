@@ -1,4 +1,4 @@
-Lien vers le code: [Code](https://github.com/4lex42/Projet_Python)
+Lien vers le code: [Code](https://github.com/4lex42/Projet_Python/blob/master/main.py)
 
 # Wiki d'Incrémentation Fonctionnelle - Projet Jeu d'Échecs
 
