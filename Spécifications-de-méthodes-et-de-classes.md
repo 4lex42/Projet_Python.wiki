@@ -14,76 +14,78 @@
     - **POST :**
         - Initialise un objet ChessGame avec une fenêtre, un ChessBoard et définit le joueur actuel sur "A".
 
-2. **Méthode : `draw_game`**
+2. **Méthode : [`draw_game`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L22)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine le jeu d'échecs sur la fenêtre, y compris le plateau, les pièces et la barre latérale.
 
-3. **Méthode : `draw_sidebar`**
+3. **Méthode : [`draw_sidebar`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L42)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine la barre latérale sur la fenêtre, affichant les noms des joueurs en fonction du tour actuel.
 
-4. **Méthode : `run`**
+4. **Méthode : [`run`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L66)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Exécute la boucle du jeu d'échecs, permettant aux joueurs de faire des mouvements soit avec la souris, soit avec l'interface CLI.
 
 ### ChessPiece, Pawn, Rook, Knight, Bishop, King, Queen (Pierre-Louis Lefevre)
-1. **Méthode : `__init__`**
+1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L6)**
     - **PRE :**
         - image est une pygame.Surface, position est un tuple de deux entiers, color est une chaîne de caractères.
     - **POST :**
         - Initialise un objet ChessPiece avec l'image, la position et la couleur fournies.
 
-2. **Méthode : `click_inside_piece`**
+2. **Méthode : [`click_inside_piece`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L15)**
     - **PRE :**
         - x et y sont des entiers représentant des coordonnées sur la fenêtre.
     - **POST :**
         - Retourne True si les coordonnées fournies sont à l'intérieur des limites de la pièce, sinon False.
 
-3. **Méthode : `move`**
+3. **Méthode : [`move`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L24)**
     - **PRE :**
         - new_position est un tuple de deux entiers représentant la position cible sur le plateau, board est un objet ChessBoard.
     - **POST :**
         - Déplace la pièce vers la nouvelle position si le mouvement est valide, met à jour le plateau en conséquence, et retourne True.
           Si le mouvement est invalide, retourne False.
 
+Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py) pour les spécifications des sous-classes de ChessPiece
+
 ### ChessBoard (Yassa Wasiq)
-1. **Méthode : `__init__`**
+1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L11)**
     - **PRE :**
         - window est une fenêtre pygame.
     - **POST :**
         - Initialise un objet ChessBoard avec une liste vide de pièces et la fenêtre fournie.
 
-2. **Méthode : `create_pieces`**
+2. **Méthode : [`create_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L20)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Crée et place les pièces d'échecs sur le plateau, y compris les pions, les tours, les cavaliers, les fous, les rois et les reines.
 
-3. **Méthode : `draw_board`**
+3. **Méthode : [`draw_board`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L87)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine le plateau d'échecs sur la fenêtre avec des cases de couleurs alternées.
 
-4. **Méthode : `draw_pieces`**
+4. **Méthode : [`draw_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L97)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine toutes les pièces d'échecs à leurs positions respectives sur la fenêtre.
 
-5. **Méthode : `shuffle_pieces`**
+5. **Méthode : [`shuffle_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L110)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Mélange les positions de chaque pièce sur le plateau de manière aléatoire.
 
-6. **Méthode : `transform_random_piece_in_queen`**
+6. **Méthode : [`transform_random_piece_in_queen`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L122)**
     - **PRE :**
         - Aucun
     - **POST :**
