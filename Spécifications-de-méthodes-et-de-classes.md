@@ -1,129 +1,92 @@
-class GameRules:
-    
-    def move_validation(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
+# Évaluation TLCA - Spécifications de méthodes et de classes
 
-    def is_checkmate(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours True ou False. Elle retourne True si l'échec et mat.
-        """
-        pass
+## Étudiants
+- Alex Laroy
+- Pierre-Louis Lefevre
+- Yassa Wasiq
 
-    def event(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
+## Spécifications des méthodes
 
-class ChessBoard:
-    
-    def __init__(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: L'objet est correctement initialisé
-        """
-        self.grid = []
+### ChessGame (Alex Laroy)
+1. **Méthode : `__init__`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Initialise un objet ChessGame avec une fenêtre, un ChessBoard et définit le joueur actuel sur "A".
 
-    def display_board(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
+2. **Méthode : `draw_game`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Dessine le jeu d'échecs sur la fenêtre, y compris le plateau, les pièces et la barre latérale.
 
-    def move_piece(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
+3. **Méthode : `draw_sidebar`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Dessine la barre latérale sur la fenêtre, affichant les noms des joueurs en fonction du tour actuel.
 
-    def is_valid_move(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours True ou False. Elle retourne True si le déplacement est valide.
-        """
-        pass
+4. **Méthode : `run`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Exécute la boucle du jeu d'échecs, permettant aux joueurs de faire des mouvements soit avec la souris, soit avec l'interface CLI.
 
-    def is_check(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours True ou False. Elle retourne True si l'échec.
-        """
-        pass
+### ChessPiece, Pawn, Rook, Knight, Bishop, King, Queen (Pierre-Louis Lefevre)
+1. **Méthode : `__init__`**
+    - **PRE :**
+        - image est une pygame.Surface, position est un tuple de deux entiers, color est une chaîne de caractères.
+    - **POST :**
+        - Initialise un objet ChessPiece avec l'image, la position et la couleur fournies.
 
+2. **Méthode : `click_inside_piece`**
+    - **PRE :**
+        - x et y sont des entiers représentant des coordonnées sur la fenêtre.
+    - **POST :**
+        - Retourne True si les coordonnées fournies sont à l'intérieur des limites de la pièce, sinon False.
 
-class ChessGame:
-    
-    def __init__(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: L'objet est correctement initialisé
-        """
-        self.board = ChessBoard()
-        self.players = []
+3. **Méthode : `move`**
+    - **PRE :**
+        - new_position est un tuple de deux entiers représentant la position cible sur le plateau, board est un objet ChessBoard.
+    - **POST :**
+        - Déplace la pièce vers la nouvelle position si le mouvement est valide, met à jour le plateau en conséquence, et retourne True.
+          Si le mouvement est invalide, retourne False.
 
-    def start(self):
-        """
-        PRE: self.board is not None and self.players is not None
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
+### ChessBoard (Yassa Wasiq)
+1. **Méthode : `__init__`**
+    - **PRE :**
+        - window est une fenêtre pygame.
+    - **POST :**
+        - Initialise un objet ChessBoard avec une liste vide de pièces et la fenêtre fournie.
 
-    def game_over(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours True ou False. Elle retourne True si le jeu est terminé.
-        """
-        pass
+2. **Méthode : `create_pieces`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Crée et place les pièces d'échecs sur le plateau, y compris les pions, les tours, les cavaliers, les fous, les rois et les reines.
 
-    def winner(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours une valeur non nulle. Elle retourne le gagnant.
-        """
-        pass
+3. **Méthode : `draw_board`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Dessine le plateau d'échecs sur la fenêtre avec des cases de couleurs alternées.
 
+4. **Méthode : `draw_pieces`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Dessine toutes les pièces d'échecs à leurs positions respectives sur la fenêtre.
 
-class ChessPiece:
-    
-    def __init__(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: L'objet est correctement initialisé
-        """
-        self.color = ""
-        self.type = ""
+5. **Méthode : `shuffle_pieces`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Mélange les positions de chaque pièce sur le plateau de manière aléatoire.
 
-    def get_legal_moves_list(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode renvoie toujours une valeur non nulle. Elle retourne la liste des mouvements légaux.
-        """
-        pass
+6. **Méthode : `transform_random_piece_in_queen`**
+    - **PRE :**
+        - Aucun
+    - **POST :**
+        - Transforme une pièce sélectionnée au hasard sur le plateau en une Reine.
 
 
-class Player:
-    
-    def __init__(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: L'objet est correctement initialisé
-        """
-        self.name = ""
-        self.color = ""
-
-    def make_move(self):
-        """
-        PRE: Aucune précondition spécifique pour cette méthode
-        POST: La méthode termine toujours avec succès (True) si aucune erreur ne se produit
-        """
-        pass
-
-![UMLCLASSDIAGRAM](https://github.com/4lex42/Projet_Python/assets/147057159/09240496-469d-4992-ab61-9e73e751fd38)
