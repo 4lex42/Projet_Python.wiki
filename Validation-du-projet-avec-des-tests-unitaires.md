@@ -8,7 +8,12 @@ Vous pouvez trouver le code source [ici](https://github.com/4lex42/Projet_Python
 
 ### 2. Tableau des Tests
 
-Le tableau excel des tests : [ici]()
+| Nom du Test                     | Statut | Résultat / Exception                              |
+|---------------------------------|--------|---------------------------------------------------|
+| test_game_initialization        | Pass   |                                                   |
+| test_draw_game                  | Pass   |                                                   |
+| test_switch_player_turn         | Pass   |                                                   |
+
 
 ### 3. Classes de Tests Unitaires
 
