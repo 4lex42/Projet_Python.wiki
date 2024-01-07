@@ -92,3 +92,16 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
         - Transforme une pièce sélectionnée au hasard sur le plateau en une Reine.
 
 
+## Spécification informelle :
+ 
+Le programme doit être structuré autour de trois classes principales : ChessGame, ChessPiece (et ses sous-classes telles que Pawn, Rook, etc.) et ChessBoard. Ces classes interagissent pour représenter le jeu d'échecs et gérer son déroulement.
+
+Une classe ChessGame encapsule la logique globale du jeu. Lors de son initialisation, elle appelle ChessBoard et définit les joueurs. Une méthode start() lance le jeu, et end() le termine, affichant le résultat. Une méthode player_move() gère les mouvements des joueurs en appelant les méthodes de la classe appropriée.
+
+La classe ChessPiece représente les pièces d'échecs. Son constructeur (init) initialise chaque pièce avec des caractéristiques spécifiées telles que son image, sa position et sa couleur. La méthode is_valid_move() vérifie la validité d'un mouvement, et execute_move() effectue le déplacement si le mouvement est valide.
+
+Des sous-classes de ChessPiece, comme Pawn, Rook, etc., peuvent étendre ces méthodes pour gérer les règles spécifiques à chaque type de pièce.
+
+La classe ChessBoard représente le plateau de jeu. Son constructeur (init) initialise le plateau et appelle une méthode pour placer les pièces dans leur position de départ. Des méthodes comme move(), win_condition(), et display_board() gèrent respectivement le mouvement des pièces, vérifient les conditions de victoire et affichent le plateau.
+
+L'interaction entre ces classes crée une structure robuste pour le jeu Loufoque. La classe ChessGame orchestre le déroulement du jeu en utilisant les fonctionnalités fournies par ChessBoard et ChessPiece pour gérer les mouvements, les règles spécifiques des pièces et l'affichage du plateau.
