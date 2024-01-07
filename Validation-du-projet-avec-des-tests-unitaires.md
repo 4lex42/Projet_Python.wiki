@@ -29,7 +29,19 @@ Vous pouvez trouver le code source [ici](https://github.com/4lex42/Projet_Python
 
 ### 2. Tableau des Tests
 
-Le tableau excel des tests : [ici]()
+| Nom du Test                                | Statut | Résultat / Exception                              |
+|--------------------------------------------|--------|---------------------------------------------------|
+| test_init_valid                            | Pass   |                                                   |
+| test_init_invalid_image                    | Fail   | TypeError: expected Surface, got str - invalid_image |
+| test_init_invalid_position                 | Fail   | TypeError: int() argument must be a string, a bytes-like object or a number, not 'tuple' - (1, 'invalid') |
+| test_init_invalid_color                    | Fail   | TypeError: expected str, bytes or os.PathLike object, not int - 123 |
+| test_click_inside_piece_valid              | Pass   |                                                   |
+| test_click_inside_piece_invalid_coordinates | Fail   | TypeError: unsupported operand type(s) for -: 'str' and 'int' - 'invalid' |
+| test_move_valid                             | Pass   |                                                   |
+| test_move_invalid_position                  | Fail   | AssertionError: False is not true                 |
+| test_move_invalid_position_same_color       | Fail   | AssertionError: False is not true                 |
+| test_move_invalid_position_opponent_piece   | Pass   |                                                   |
+
 
 ### 3. Classes de Tests Unitaires
 
