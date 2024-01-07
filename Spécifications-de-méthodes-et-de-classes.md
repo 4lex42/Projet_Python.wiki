@@ -77,36 +77,49 @@ Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c
         - window est une fenêtre pygame.
     - **POST :**
         - Initialise un objet ChessBoard avec une liste vide de pièces et la fenêtre fournie.
+    - **RAISES :**
+        - ValueError: Erreur si la fenêtre n'est pas une instance de pygame.Surface.
+        - RuntimeError: Erreur lors de l'initialisation du plateau d'échecs.
 
 2. **Méthode : [`create_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L20)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Crée et place les pièces d'échecs sur le plateau, y compris les pions, les tours, les cavaliers, les fous, les rois et les reines.
+    - **RAISE :**
+        - RuntimeError: Erreur lors de la création et du placement des pièces d'échecs.
 
 3. **Méthode : [`draw_board`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L87)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine le plateau d'échecs sur la fenêtre avec des cases de couleurs alternées.
+    - **RAISE :**
+        - RuntimeError: Erreur lors du dessin du plateau d'échecs.
 
 4. **Méthode : [`draw_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L97)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine toutes les pièces d'échecs à leurs positions respectives sur la fenêtre.
+    - **RAISE :**
+        - RuntimeError: Erreur lors du dessin des pièces d'échecs.
 
 5. **Méthode : [`shuffle_pieces`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L110)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Mélange les positions de chaque pièce sur le plateau de manière aléatoire.
+    - **RAISE :**
+        - RuntimeError: Erreur lors du mélange des pièces sur le plateau.
 
 6. **Méthode : [`transform_random_piece_in_queen`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_board.py#L122)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Transforme une pièce sélectionnée au hasard sur le plateau en une Reine.
+    - **RAISE :**
+        - RuntimeError: Erreur lors de la transformation d'une pièce en Reine.
 
 
 ## Spécification informelle :
