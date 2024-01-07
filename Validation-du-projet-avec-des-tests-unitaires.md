@@ -66,8 +66,13 @@ Les classes de tests unitaires sont implémentées pour chaque méthode. Consult
 Vous pouvez trouver le code source [ici](https://github.com/4lex42/Projet_Python/blob/master/chess_board.py).
 
 ### 2. Tableau des Tests
+| Nom du Test                          | Statut | Résultat / Exception                                           |
+|--------------------------------------|--------|----------------------------------------------------------------|
+| test_add_piece                       | Pass   |                                                                |
+| test_remove_piece                    | Pass   |                                                                |
+| test_shuffle_pieces                  | Pass   | Shuffled positions are different from initial positions        |
+| test_transform_random_piece_in_queen | Pass   | Number of pieces remains the same; Transformed piece is a Queen |
 
-Le tableau excel des tests : [ici]()
 
 ### 3. Classes de Tests Unitaires
 
