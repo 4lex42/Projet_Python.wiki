@@ -13,24 +13,32 @@
         - Aucun
     - **POST :**
         - Initialise un objet ChessGame avec une fenêtre, un ChessBoard et définit le joueur actuel sur "A".
+    - **RAISE :**
+        - RuntimeError: Erreur lors de l'initialisation de Pygame.
 
 2. **Méthode : [`draw_game`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L22)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine le jeu d'échecs sur la fenêtre, y compris le plateau, les pièces et la barre latérale.
+    - **RAISE :**
+        - RuntimeError: Erreur lors du dessin du jeu.
 
 3. **Méthode : [`draw_sidebar`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L42)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Dessine la barre latérale sur la fenêtre, affichant les noms des joueurs en fonction du tour actuel.
+    - **RAISE :**
+        - RuntimeError: Erreur lors du dessin de la barre latérale.
 
 4. **Méthode : [`run`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L66)**
     - **PRE :**
         - Aucun
     - **POST :**
         - Exécute la boucle du jeu d'échecs, permettant aux joueurs de faire des mouvements soit avec la souris, soit avec l'interface CLI.
+    - **RAISE :**
+        - RuntimeError: Erreur lors de l'exécution de la boucle du jeu d'échecs.
 
 ### ChessPiece, Pawn, Rook, Knight, Bishop, King, Queen (Pierre-Louis Lefevre)
 1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L6)**
@@ -48,7 +56,7 @@
         - x et y sont des entiers représentant des coordonnées sur la fenêtre.
     - **POST :**
         - Retourne True si les coordonnées fournies sont à l'intérieur des limites de la pièce, sinon False.
-    - **RAISES :**
+    - **RAISE :**
         - TypeError: Si x ou y ne sont pas des entiers.
 
 3. **Méthode : [`move`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L24)**
