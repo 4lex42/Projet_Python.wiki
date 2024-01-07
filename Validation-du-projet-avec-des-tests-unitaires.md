@@ -18,7 +18,3 @@ Les classes de tests unitaires sont implémentées pour chaque méthode. Consult
 - Ont-ils aidé à identifier des failles dans le code? Oui/Non
 - Code coverage des tests sur les méthodes testées : X%
 
-## Facultatif : Vidéo de Démo (2 minutes)
-
-Lien vers la video ici.
-
