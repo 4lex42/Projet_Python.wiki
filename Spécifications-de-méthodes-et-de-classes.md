@@ -8,7 +8,7 @@
 ## Spécifications des méthodes
 
 ### ChessGame (Alex Laroy)
-1. **Méthode : `__init__`(https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L13)**
+1. **Méthode : [`__init__`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_game.py#L13)**
     - **PRE :**
         - Aucun
     - **POST :**
