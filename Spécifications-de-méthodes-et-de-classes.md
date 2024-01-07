@@ -38,12 +38,18 @@
         - image est une pygame.Surface, position est un tuple de deux entiers, color est une chaîne de caractères.
     - **POST :**
         - Initialise un objet ChessPiece avec l'image, la position et la couleur fournies.
+    - **RAISES :**
+        - TypeError: Si l'image n'est pas une instance de pygame.Surface.
+        - TypeError: Si la position n'est pas un tuple de deux entiers.
+        - TypeError: Si la couleur n'est pas une chaîne de caractères.
 
 2. **Méthode : [`click_inside_piece`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L15)**
     - **PRE :**
         - x et y sont des entiers représentant des coordonnées sur la fenêtre.
     - **POST :**
         - Retourne True si les coordonnées fournies sont à l'intérieur des limites de la pièce, sinon False.
+    - **RAISES :**
+        - TypeError: Si x ou y ne sont pas des entiers.
 
 3. **Méthode : [`move`](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py#L24)**
     - **PRE :**
@@ -51,6 +57,9 @@
     - **POST :**
         - Déplace la pièce vers la nouvelle position si le mouvement est valide, met à jour le plateau en conséquence, et retourne True.
           Si le mouvement est invalide, retourne False.
+    - **RAISES :**
+        - TypeError: Si new_position n'est pas un tuple de deux entiers.
+        - RuntimeError: Si une erreur survient lors de la mise à jour de la position.
 
 Voir le [code source](https://github.com/4lex42/Projet_Python/blob/6e16d6bd3833c87186cbbe7b4573259e0977f169/chess_pieces.py) pour les spécifications des sous-classes de ChessPiece
 
