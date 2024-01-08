@@ -23,7 +23,7 @@ Les classes de tests unitaires sont implémentées pour chaque méthode. Consult
 
 - Les tests ont-ils réussi du premier coup? Non
 - Ont-ils aidé à identifier des failles dans le code? Oui
-- Code coverage des tests sur les méthodes testées : 92%
+- Code coverage des tests sur les méthodes testées : 100%
 
 
 ## Étudiant : Pierre-Louis Lefevre
