@@ -13,6 +13,8 @@ Vous pouvez trouver le code source [ici](https://github.com/4lex42/Projet_Python
 | test_game_initialization        | Pass   |                                                   |
 | test_draw_game                  | Pass   |                                                   |
 | test_switch_player_turn         | Pass   |                                                   |
+| test_draw_game                  | Pass   |                                                   |
+| test_run_with_mouse_input       | Pass   |                                                   |
 
 
 ### 3. Classes de Tests Unitaires
@@ -37,14 +39,14 @@ Vous pouvez trouver le code source [ici](https://github.com/4lex42/Projet_Python
 | Nom du Test                                | Statut | Résultat / Exception                              |
 |--------------------------------------------|--------|---------------------------------------------------|
 | test_init_valid                            | Pass   |                                                   |
-| test_init_invalid_image                    | Fail   | TypeError: expected Surface, got str - invalid_image |
-| test_init_invalid_position                 | Fail   | TypeError: int() argument must be a string, a bytes-like object or a number, not 'tuple' - (1, 'invalid') |
-| test_init_invalid_color                    | Fail   | TypeError: expected str, bytes or os.PathLike object, not int - 123 |
-| test_click_inside_piece_valid              | Pass   |                                                   |
-| test_click_inside_piece_invalid_coordinates | Fail   | TypeError: unsupported operand type(s) for -: 'str' and 'int' - 'invalid' |
+| test_init_invalid_image                    | Pass   |                                                   |
+| test_init_invalid_position                 | Pass   |                                                   |
+| test_init_invalid_color                    | Pass   |                                                   |
+| test_click_inside_piece_valid              | Fail   | AssertionError: False is not true                 |
+| test_click_inside_piece_invalid_coordinates | Pass   |                                                   |
 | test_move_valid                             | Pass   |                                                   |
 | test_move_invalid_position                  | Fail   | AssertionError: False is not true                 |
-| test_move_invalid_position_same_color       | Fail   | AssertionError: False is not true                 |
+| test_move_invalid_position_same_color       | Pass   |                                                   |
 | test_move_invalid_position_opponent_piece   | Pass   |                                                   |
 
 
@@ -56,7 +58,7 @@ Les classes de tests unitaires sont implémentées pour chaque méthode. Consult
 
 - Les tests ont-ils réussi du premier coup? Non
 - Ont-ils aidé à identifier des failles dans le code? Oui
-- Code coverage des tests sur les méthodes testées : 87%
+- Code coverage des tests sur les méthodes testées : 98%
 
 
 ## Étudiant : Yassa Wasiq
